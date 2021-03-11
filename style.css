@@ -138,9 +138,35 @@
     fill: rgba(255, 255, 255, 0);
 }
 
+.yey {
+    animation-duration: 0.5s;
+    animation-fill-mode: both;
+    animation-name: yey;
+    animation-timing-function: linear;
+    cursor: default;
+    pointer-events: none;
+    color: black;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin-right: -50%;
+    transform: translate(-50%, -50%);
+}
+
 @keyframes dash {
     100% {
         stroke-dashoffset: 10;
         fill: white;
+    }
+}
+
+@keyframes yey {
+    0% {
+        transform: translate(-50%, -50%) scale(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(1.5);
+        opacity: 0;
     }
 }
