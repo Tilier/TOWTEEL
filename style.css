@@ -153,6 +153,10 @@
     transform: translate(-50%, -50%);
 }
 
+.shnaz {
+    height: 400vh;
+}
+
 @keyframes dash {
     100% {
         stroke-dashoffset: 10;
